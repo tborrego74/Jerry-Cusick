@@ -9,6 +9,7 @@ Concept site for Jerry Cusick, Colorado mortgage loan officer. Work happens on `
 - `api/lead.js`: receives a form or calculator lead and forwards it to the CRM webhook. Nothing is stored or logged.
 - `api/track.js`: anonymous counters (visit, calculator start, calculator hand-off).
 - `api/stats.js`: numbers for the admin page.
+- `api/keepalive.js`: daily heartbeat (Vercel cron in `vercel.json`) so the free Supabase project is never paused for inactivity.
 
 ## Settings (Vercel project, Environment Variables)
 
